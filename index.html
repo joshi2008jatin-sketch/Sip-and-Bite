@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sip & Bite | Winter Edition</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-image: linear-gradient(rgba(242, 247, 252, 0.88), rgba(242, 247, 252, 0.88)), url('https://images.pexels.com/photos/29678809/pexels-photo-29678809.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    .bg-cafe-brown {
+      background-color: #1f4734;
+      color: #f8f1e5;
+    }
+    .bg-cafe-gold {
+      background-color: #d4af37;
+      color: #1a1a1a;
+    }
+    .bg-cafe-dark {
+      background-color: #6e2629;
+      color: #f8f1e5;
+      transition: transform 0.2s ease;
+    }
+    .bg-cafe-dark:hover {
+      transform: translateY(-4px);
+    }
+    .btn-cafe {
+      background-color: #8b2635;
+      color: #f8f1e5;
+      border: 1px solid #d4af37;
+    }
+    .btn-cafe:hover {
+      background-color: #d4af37;
+      color: #1a1a1a;
+      border-color: #1a1a1a;
+    }
+    .card-img-top {
+      height: 160px;
+      object-fit: cover;
+    }
+    .snowflakes {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 9999;
+      overflow: hidden;
+      pointer-events: none; /* Allows clicking through the snow */
+    }
+    .snowflake {
+      position: absolute;
+      top: -10%;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 1.2rem;
+      text-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+      animation: fall linear infinite;
+    }
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(110vh) rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="snowflakes">
+    <div class="snowflake" style="left: 10%; animation-duration: 9s;">❄</div>
+    <div class="snowflake" style="left: 28%; animation-duration: 12s; animation-delay: 2s;">❅</div>
+    <div class="snowflake" style="left: 50%; animation-duration: 10s; animation-delay: 4s;">❄</div>
+    <div class="snowflake" style="left: 72%; animation-duration: 13s; animation-delay: 1s;">❆</div>
+    <div class="snowflake" style="left: 90%; animation-duration: 11s; animation-delay: 3s;">❄</div>
+  </div>
+
+  <header class="sticky-top bg-cafe-brown p-3 d-flex justify-content-between align-items-center flex-wrap gap-2 shadow-sm">
+    <div>
+      <h2 class="fst-italic m-0">🎄 Sip&Bite ❄️</h2>
+      <small class="fst-italic">Every warm sip melts the winter chill - every bite brings holiday cheer</small>
+    </div>
+    <div class="d-flex gap-2">
+      <a href="#account-section" class="btn btn-cafe fw-semibold">Login</a>
+      <a href="#account-section" class="btn bg-cafe-gold fw-semibold">Sign Up</a>
+    </div>
+  </header>
+
+  <nav class="bg-cafe-gold p-3 fst-italic fs-5 d-flex justify-content-around flex-wrap shadow-sm">
+    <span>Tea</span>
+    <span>Coffee</span>
+    <span>Cakes</span>
+    <span>Biscuits</span>
+    <span>Pastries</span>
+  </nav>
+
+  <div class="w-100 mb-4 shadow" style="height: 360px; overflow: hidden; background-color: #1a1a1a;">
+    <video autoplay muted loop playsinline class="w-100 h-100 object-fit-cover">
+      <source src="h.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="container my-4">
+    
+    <!-- Tea Row -->
+    <div class="row g-4 mb-4">
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkFpv-XFTz124tzrCDGL3KX0_ZDntcmAVcPxGqs-M7ZQ&s=10" class="card-img-top rounded-top-4" alt="Masala Tea">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Masala Tea : 2$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <a href="./Sip&Bite2.html" class="text-decoration-none text-reset">
+          <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWBKfinKtnB85VQwe_w4QF9QZDvkiAr-NRU8HA8euQUkoix1LdSOEX0f3v&s=10" class="card-img-top rounded-top-4" alt="Rose Tea">
+            <div class="card-body text-center">
+              <p class="card-text fw-semibold m-0">Rose Tea : 2.7$</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfUjpMqzfGuXt88o5gnKV62gg1YT8DC9fiAyGt_H28Y2q8hdmx4BBRVXli&s=10" class="card-img-top rounded-top-4" alt="Elaichi Tea">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Elaichi Tea : 2$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd5kUfvvfYsIkVcsr_dTY3Jc2rFG3-1-CmL8k6C8WkSADETwibOnHvBAjT&s=10" class="card-img-top rounded-top-4" alt="Chocolate Tea">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Chocolate Tea: 3$</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Coffee Row -->
+    <div class="row g-4 mb-4">
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZdI5iNTNDzofwExwn-fQ0F2kEZDL0inp_YyKsaAj8tw&s=10" class="card-img-top rounded-top-4" alt="Black Coffee">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Black Coffee : 3.8$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://www.brighteyedbaker.com/wp-content/uploads/2024/07/Dulce-de-Leche-Latte-Recipe.jpg" class="card-img-top rounded-top-4" alt="Latte Coffee">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Latte Coffee: 4.5$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdhmcpPhYkQQG-pMrvZd5GoB0meHVaFL94ldy3ircW7yvAOqbzo4Gy1h5y&s=10" class="card-img-top rounded-top-4" alt="Americano Coffee">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Americano Coffee : 5.1$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://cdn.shopify.com/s/files/1/2222/2441/articles/blog-mocha-coffee-recipe-cover.jpg" class="card-img-top rounded-top-4" alt="Mocha Coffee">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Mocha Coffee : 5.1$</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Biscuits & Pastries Row -->
+    <div class="row g-4 mb-4">
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaJTo7ncd--lGwqLqsGY88MT_KNjeOw89Ezwp4R0L9AA&s=10" class="card-img-top rounded-top-4" alt="Cookies">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Cookies [4 pieces]: 2$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQMPGiU0RaZjKRujaicaZPKDJzXNFrGgFc1PRyq4Miu34mQrjSKigl6a8&s=10" class="card-img-top rounded-top-4" alt="Croissant">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Croissant: 1.5$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://theskylights.in/wp-content/uploads/2024/10/Pastry-jodhpur-sweet-home-and-bakerrs.jpg" class="card-img-top rounded-top-4" alt="Pastries">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Pastries: 4.4$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZljQxxZS4Adtj1PPCsVlHDYcwbLWggIbTF3XBT0GR-f1ZP7tjU6qxyorg&s=10" class="card-img-top rounded-top-4" alt="Donuts">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Donuts: 5.6$</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 mb-4">
+      <div class="col-12 col-sm-6 col-md-3">
+        <a href="./sip&bite1.html" class="text-decoration-none text-reset">
+          <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxbqSOuAbiWfDjB0Qv_5G9AyA_KMbmfxMsTRXV8hlLGK8geBxcshogDpg&s=10" class="card-img-top rounded-top-4" alt="Chocolate Cake">
+            <div class="card-body text-center">
+              <p class="card-text fw-semibold m-0">Chocolate Cake: 4.6$</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_ptkoEZzJYp6bVCTIglW0nPGs-HGqrAlkzB07KBYfZlCpSNBK1XL_9j8&s=10" class="card-img-top rounded-top-4" alt="Black Forest Cake">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Black Forest Cake: 7.3$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://vikalinka.com/wp-content/uploads/2022/03/Carrot-Cake-14-Edit.jpg" class="card-img-top rounded-top-4" alt="Carrot Cake">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Carrot Cake: 6.9$</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-3">
+        <div class="card bg-cafe-dark rounded-4 h-100 border-0 shadow">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXhljzCz0_9_sKmUiXLHUjm54AoMGm2-3ESyPiMi61tQ&s=10" class="card-img-top rounded-top-4" alt="Red Velvet">
+          <div class="card-body text-center">
+            <p class="card-text fw-semibold m-0">Red Velvet: 7$</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="account-section" class="row g-4 my-5">
+      <div class="col-12 col-md-6">
+        <div class="bg-cafe-dark p-4 rounded-4 shadow h-100">
+          <h4 class="fst-italic mb-3">Login</h4>
+          <form action="#">
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" placeholder="Enter your password" required>
+            </div>
+            <button type="submit" class="btn bg-cafe-gold w-100 fw-bold">Login</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="bg-cafe-dark p-4 rounded-4 shadow h-100">
+          <h4 class="fst-italic mb-3">Sign Up</h4>
+          <form action="#">
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" placeholder="Create a password" required>
+            </div>
+            <button type="submit" class="btn bg-cafe-gold w-100 fw-bold">Create Account</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-cafe-brown py-3 mt-5">
+    <marquee behavior="scroll" direction="left" scrollamount="7">
+      <span style="color: #f8e59b;">
+        ❄️ Merry Christmas & Happy Winter from Sip & Bite! &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🎄 Winter Holiday Sale: 30% off on all Christmas cakes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        ❄️ Merry Christmas & Happy Winter from Sip & Bite! &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🎄 Winter Holiday Sale: 30% off on all Christmas cakes 
+      </span>
+    </marquee>
+  </footer>
+
+</body>
+</html>

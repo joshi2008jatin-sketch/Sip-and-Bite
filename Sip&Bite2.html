@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rose Tea - Sip & Bite</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-image: linear-gradient(rgba(242, 247, 252, 0.9), rgba(242, 247, 252, 0.9)), url('https://images.pexels.com/photos/29678809/pexels-photo-29678809.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    .bg-cafe-brown {
+      background-color: #1f4734;
+      color: #f8f1e5;
+    }
+    .bg-cafe-gold {
+      background-color: #d4af37;
+      color: #1a1a1a;
+    }
+    .bg-cafe-dark {
+      background-color: #6e2629;
+      color: #f8f1e5;
+    }
+    .item-photo {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="sticky-top bg-cafe-brown p-3 d-flex justify-content-between align-items-center shadow-sm">
+    <div>
+      <h2 class="fst-italic m-0">🎄 Sip & Bite ❄️</h2>
+      <small class="fst-italic">Every warm sip melts the winter chill - every bite brings holiday cheer</small>
+    </div>
+    <a href="index.html" class="btn bg-cafe-gold fw-semibold">← Back to Menu</a>
+  </header>
+
+  <div class="container my-5">
+
+    <div class="bg-cafe-dark p-4 rounded-4 shadow mb-4">
+      <div class="row g-4 align-items-center">
+        
+        <div class="col-12 col-md-5">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWBKfinKtnB85VQwe_w4QF9QZDvkiAr-NRU8HA8euQUkoix1LdSOEX0f3v&s=10"
+               alt="Rose Tea"
+               class="item-photo rounded-4 shadow">
+        </div>
+
+        <div class="col-12 col-md-7">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <h2 class="fst-italic m-0">Rose Tea</h2>
+            <span class="badge bg-cafe-gold fs-5">2.7$</span>
+          </div>
+          <hr class="border-light">
+
+          <h5 class="text-warning fst-italic">What It Contains:</h5>
+          <ul>
+            <li>Organic dried Damascus rose petals &amp; rosewater essence</li>
+            <li>Assam black tea leaves brewed with steamed milk</li>
+            <li>Crushed green cardamom pods &amp; natural wildflower honey</li>
+          </ul>
+
+          <h5 class="text-warning fst-italic mt-4">Customer Feedbacks:</h5>
+          <div id="feedback-list" class="d-flex flex-column gap-2">
+            <div class="p-2 px-3 rounded-3" style="background-color: rgba(255, 255, 255, 0.12);">
+              <strong>ishal</strong> ⭐⭐⭐⭐ — <small>"So soothing in winter! Real rose aroma and light sweetness."</small>
+            </div>
+            <div class="p-2 px-3 rounded-3" style="background-color: rgba(255, 255, 255, 0.12);">
+              <strong>jagrit</strong> ⭐⭐⭐⭐⭐ — <small>"Best floral tea on the menu, tastes fresh and warm."</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="row g-4">
+      
+      <div class="col-12 col-md-6">
+        <div class="bg-cafe-dark p-4 rounded-4 shadow h-100">
+          <h4 class="text-warning fst-italic mb-3">Prepared By Our Chef</h4>
+          <p class="mb-2"><strong>Chef Name:</strong> Chef Nistha vyas</p>
+          <p class="mb-2"><strong>Education:</strong> B.Sc. in Hospitality &amp; Culinary Arts, IHM Mumbai</p>
+          <p class="mb-0"><strong>Experience:</strong> 9+ years specializing in artisanal herbal infusions and specialty teas</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="bg-cafe-dark p-4 rounded-4 shadow h-100">
+          <h4 class="text-warning fst-italic mb-3">Write a Review &amp; Feedback</h4>
+          <form onsubmit="addFeedback(event)">
+            <div class="mb-2">
+              <label class="form-label">Your Name</label>
+              <input type="text" id="reviewer-name" class="form-control" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Your Feedback</label>
+              <textarea id="reviewer-text" class="form-control" rows="2" placeholder="Share how you liked the Rose Tea..." required></textarea>
+            </div>
+            <button type="submit" class="btn bg-cafe-gold w-100 fw-bold">Submit Feedback</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  
+
+</body>
+</html>
